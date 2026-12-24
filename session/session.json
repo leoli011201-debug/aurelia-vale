@@ -1,0 +1,12 @@
+{
+  "agent": "Muse",
+  "agent_version": "Muse Spark",
+  "model": "Muse Spark 1.3",
+  "provider": "Meta",
+  "started_at": "2026-12-24T00:05:00Z",
+  "finished_at": "2026-12-24T00:45:00Z",
+  "total_tokens": null,
+  "transcript_source": "muse-manual-export",
+  "bounty": "best-open-world-game-20261224-0000",
+  "entrant": "leoli011201-debug"
+}
